@@ -67,10 +67,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	int		j;
 
 	if (!s1 || !set)
-	{
-		newstr = malloc(0);
-		return (newstr);
-	}
+		return (NULL);
 	str = (char *)s1;
 	if (ft_strlen(set) == 0)
 	{

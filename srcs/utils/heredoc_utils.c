@@ -52,10 +52,8 @@ void	child_heredoc(t_exec *exec, char *delim,
 {
 	char	*line;
 	int		normal_exit;
-	int		expand;
 
 	normal_exit = 0;
-	expand = exec->data->expand;
 	check_exec(exec);
 	g_ack = 0;
 	signal(SIGINT, handle_sigint_son);
